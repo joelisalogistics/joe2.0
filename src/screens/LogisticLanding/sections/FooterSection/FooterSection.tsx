@@ -1,5 +1,5 @@
 import React from "react";
-import { Instagram, Facebook, Linkedin, Twitter } from "lucide-react";
+import { Instagram, Facebook, Linkedin, Twitter, MapPin, Phone, Mail } from "lucide-react";
 
 export const FooterSection = (): JSX.Element => {
   return (
@@ -15,33 +15,55 @@ export const FooterSection = (): JSX.Element => {
             />
           </div>
 
-          {/* Stay in Touch */}
-          <div className="flex flex-col items-start gap-4 md:gap-6 flex-1 max-w-xl">
-            <h3 className="[font-family:'Anton',Helvetica] font-normal text-white text-2xl md:text-3xl lg:text-4xl tracking-[0.80px] leading-tight">
-              Stay in Touch
-            </h3>
-            
-            <p className="[font-family:'Inter',Helvetica] font-normal text-[#c6c8cb] text-sm md:text-base tracking-[-0.25px] leading-relaxed">
-              Subscribe us & receive our latest news & articles
-            </p>
-
-            <div className="flex flex-col md:flex-row items-stretch gap-3 w-full">
-              <input
-                type="email"
-                placeholder="Email Address.."
-                className="flex-1 px-5 py-3 bg-white/5 border border-[#5a636f] rounded-lg [font-family:'Inter',Helvetica] font-normal text-white text-sm md:text-base placeholder:text-[#9da4ad] focus:outline-none focus:border-white/30"
-              />
-              <button className="px-8 py-3 bg-[#2563eb] hover:bg-[#1d4ed8] text-white rounded-lg [font-family:'Inter',Helvetica] font-semibold text-sm md:text-base tracking-[-0.25px] transition-colors whitespace-nowrap">
-                Subscribe Now
-              </button>
+          {/* Contact Information */}
+          <div className="flex flex-col items-start gap-6 md:gap-8 flex-1 max-w-xl">
+            {/* Address */}
+            <div className="flex items-start gap-4">
+              <div className="w-12 h-12 rounded-full bg-[#2563eb]/20 flex items-center justify-center flex-shrink-0">
+                <MapPin className="w-6 h-6 text-[#2563eb]" />
+              </div>
+              <div className="flex flex-col gap-1">
+                <h4 className="[font-family:'Inter',Helvetica] font-semibold text-white text-lg md:text-xl tracking-[-0.25px]">
+                  Address
+                </h4>
+                <p className="[font-family:'Inter',Helvetica] font-normal text-[#c6c8cb] text-sm md:text-base tracking-[-0.25px] leading-relaxed">
+                  2897 St.Clair Avenue East, Toronto, ON M4B 1N5
+                </p>
+              </div>
             </div>
 
-            <p className="[font-family:'Inter',Helvetica] font-normal text-[#c6c8cb] text-sm md:text-base tracking-[-0.25px] leading-relaxed mt-2">
-              Our local reach and expertise ensures that your goods are transported safely, on time.
-            </p>
+            {/* Phone Number */}
+            <div className="flex items-start gap-4">
+              <div className="w-12 h-12 rounded-full bg-[#2563eb]/20 flex items-center justify-center flex-shrink-0">
+                <Phone className="w-6 h-6 text-[#2563eb]" />
+              </div>
+              <div className="flex flex-col gap-1">
+                <h4 className="[font-family:'Inter',Helvetica] font-semibold text-white text-lg md:text-xl tracking-[-0.25px]">
+                  Phone Number
+                </h4>
+                <p className="[font-family:'Inter',Helvetica] font-normal text-[#c6c8cb] text-sm md:text-base tracking-[-0.25px] leading-relaxed">
+                  +1 (647) 886-0775
+                </p>
+              </div>
+            </div>
+
+            {/* Email */}
+            <div className="flex items-start gap-4">
+              <div className="w-12 h-12 rounded-full bg-[#2563eb]/20 flex items-center justify-center flex-shrink-0">
+                <Mail className="w-6 h-6 text-[#2563eb]" />
+              </div>
+              <div className="flex flex-col gap-1">
+                <h4 className="[font-family:'Inter',Helvetica] font-semibold text-white text-lg md:text-xl tracking-[-0.25px]">
+                  Email
+                </h4>
+                <p className="[font-family:'Inter',Helvetica] font-normal text-[#c6c8cb] text-sm md:text-base tracking-[-0.25px] leading-relaxed">
+                  info@joelisalogistics.ca
+                </p>
+              </div>
+            </div>
 
             {/* Social Icons */}
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-3 mt-2">
               <a
                 href="#"
                 className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"
